@@ -1,0 +1,6 @@
+print("Welcome to the world of programming.")
+print(63)
+print("Hello Python \n")
+print("Hello", 72)
+print("Welcome to", end="÷")
+print("I love Python")
